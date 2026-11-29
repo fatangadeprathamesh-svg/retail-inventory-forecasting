@@ -139,8 +139,8 @@ def print_turnover_analysis(cat_summary: pd.DataFrame, sku_summary: Optional[pd.
     print("               CATEGORY-WISE INVENTORY TURNOVER & PERFORMANCE REPORT")
     print("=" * 95)
     print(
-        f"{'CATEGORY':<14} {'UNITS SOLD':<12} {'REVENUE ($)':<14} {'COGS ($)':<12} "
-        f"{'AVG INV ($)':<14} {'TURNOVER':<10} {'DSI (DAYS)':<12} {'VELOCITY':<12}"
+        f"{'CATEGORY':<14} {'UNITS SOLD':<12} {'REVENUE (₹)':<16} {'COGS (₹)':<14} "
+        f"{'AVG INV (₹)':<16} {'TURNOVER':<10} {'DSI (DAYS)':<12} {'VELOCITY':<12}"
     )
     print("-" * 95)
 
@@ -148,9 +148,9 @@ def print_turnover_analysis(cat_summary: pd.DataFrame, sku_summary: Optional[pd.
         print(
             f"{row['category']:<14} "
             f"{int(row['total_units_sold']):<12,d} "
-            f"${row['total_revenue']:<13,.2f} "
-            f"${row['cogs']:<11,.2f} "
-            f"${row['avg_inventory_value']:<13,.2f} "
+            f"₹{row['total_revenue']:<15,.2f} "
+            f"₹{row['cogs']:<13,.2f} "
+            f"₹{row['avg_inventory_value']:<15,.2f} "
             f"{row['turnover_ratio']:<10.2f} "
             f"{row['dsi_days']:<12.1f} "
             f"[{row['velocity_rank']}]"
@@ -161,14 +161,14 @@ def print_turnover_analysis(cat_summary: pd.DataFrame, sku_summary: Optional[pd.
         print("\n" + "=" * 95)
         print("                        TOP 5 FAST-MOVING SKUs")
         print("=" * 95)
-        print(f"{'SKU':<14} {'PRODUCT NAME':<30} {'CATEGORY':<13} {'COGS ($)':<12} {'TURNOVER':<10} {'RANK':<12}")
+        print(f"{'SKU':<14} {'PRODUCT NAME':<30} {'CATEGORY':<13} {'COGS (₹)':<14} {'TURNOVER':<10} {'RANK':<12}")
         print("-" * 95)
         for _, row in sku_summary.head(5).iterrows():
             print(
                 f"{row['sku']:<14} "
                 f"{row['name'][:28]:<30} "
                 f"{row['category']:<13} "
-                f"${row['cogs']:<11,.2f} "
+                f"₹{row['cogs']:<13,.2f} "
                 f"{row['turnover_ratio']:<10.2f} "
                 f"[{row['velocity_rank']}]"
             )

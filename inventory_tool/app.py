@@ -292,7 +292,7 @@ with col2:
     st.markdown(
         f"""<div class="kpi-card">
             <div class="kpi-title">Inventory Valuation</div>
-            <div class="kpi-value">${total_val:,.2f}</div>
+            <div class="kpi-value">₹{total_val:,.2f}</div>
         </div>""",
         unsafe_allow_html=True,
     )
@@ -310,7 +310,7 @@ with col4:
     st.markdown(
         f"""<div class="kpi-card">
             <div class="kpi-title">Historical Sales</div>
-            <div class="kpi-value">${total_revenue:,.2f}</div>
+            <div class="kpi-value">₹{total_revenue:,.2f}</div>
         </div>""",
         unsafe_allow_html=True,
     )
@@ -488,9 +488,9 @@ with tab_turnover:
             "category", "total_units_sold", "total_revenue", "cogs", "avg_inventory_value", "turnover_ratio", "dsi_days", "velocity_rank"
         ]].copy()
 
-        styled_cat["total_revenue"] = styled_cat["total_revenue"].apply(lambda x: f"${x:,.2f}")
-        styled_cat["cogs"] = styled_cat["cogs"].apply(lambda x: f"${x:,.2f}")
-        styled_cat["avg_inventory_value"] = styled_cat["avg_inventory_value"].apply(lambda x: f"${x:,.2f}")
+        styled_cat["total_revenue"] = styled_cat["total_revenue"].apply(lambda x: f"₹{x:,.2f}")
+        styled_cat["cogs"] = styled_cat["cogs"].apply(lambda x: f"₹{x:,.2f}")
+        styled_cat["avg_inventory_value"] = styled_cat["avg_inventory_value"].apply(lambda x: f"₹{x:,.2f}")
         styled_cat["turnover_ratio"] = styled_cat["turnover_ratio"].apply(lambda x: f"{x:.2f}x")
         styled_cat["dsi_days"] = styled_cat["dsi_days"].apply(lambda x: f"{x:.1f} days")
 
@@ -627,8 +627,8 @@ with tab_catalog:
                 "Stock": meta["stock"],
                 "ROP": meta["reorder_point"],
                 "Lead Time": f"{meta['lead_time_days']}d",
-                "Unit Cost": f"${meta['unit_cost']:.2f}",
-                "Price": f"${meta['unit_price']:.2f}",
+                "Unit Cost": f"₹{meta['unit_cost']:.2f}",
+                "Price": f"₹{meta['unit_price']:.2f}",
             })
         inv_df = pd.DataFrame(inv_rows)
         st.dataframe(inv_df, use_container_width=True, hide_index=True)

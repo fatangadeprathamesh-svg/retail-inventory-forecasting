@@ -58,8 +58,8 @@ inventory_tool/
           "stock": 120,
           "reorder_point": 30,
           "lead_time_days": 5,
-          "unit_cost": 18.50,
-          "unit_price": 35.00
+          "unit_cost": 450.00,
+          "unit_price": 899.00
       }
   }
   ```
@@ -191,12 +191,12 @@ STATUS         PRI   SKU            PRODUCT NAME                 STOCK   ROP    
 ===============================================================================================
                CATEGORY-WISE INVENTORY TURNOVER & PERFORMANCE REPORT
 ===============================================================================================
-CATEGORY       UNITS SOLD   REVENUE ($)    COGS ($)     AVG INV ($)    TURNOVER   DSI (DAYS)   VELOCITY    
+CATEGORY       UNITS SOLD   REVENUE (₹)      COGS (₹)       AVG INV (₹)      TURNOVER   DSI (DAYS)   VELOCITY    
 -----------------------------------------------------------------------------------------------
-Grocery        988          $13,558.00     $7,742.00    $922.79        8.39       8.9          [Fast-Moving]
-Electronics    1,899        $54,737.27     $25,930.40   $3,932.27      6.59       11.4         [Fast-Moving]
-Home           554          $15,848.00     $6,941.00    $1,250.99      5.55       13.5         [Slow-Moving]
-Clothing       903          $26,053.50     $10,149.00   $2,240.89      4.53       16.6         [Slow-Moving]
+Grocery        988          ₹751,812.00      ₹425,800.00    ₹50,930.67       8.36       9.0          [Fast-Moving]
+Electronics    1,899        ₹1,573,401.00    ₹754,740.00    ₹117,003.47      6.45       11.6         [Fast-Moving]
+Home           554          ₹519,646.00      ₹217,000.00    ₹38,948.67       5.57       13.5         [Slow-Moving]
+Clothing       903          ₹901,197.00      ₹338,250.00    ₹75,036.67       4.51       16.6         [Slow-Moving]
 ===============================================================================================
 ```
 

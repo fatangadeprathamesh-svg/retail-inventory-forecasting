@@ -1,676 +1,676 @@
 date,sku,name,category,units_sold,stock_level,unit_cost,unit_price,reorder_point
-2026-01-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,114,18.5,35.0,30
-2026-01-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,77,42.0,79.99,25
-2026-01-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,240,4.2,12.99,60
-2026-01-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,83,6.5,11.5,40
-2026-01-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,66,9.8,16.99,20
-2026-01-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,133,8.0,22.0,45
-2026-01-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,48,21.0,49.5,20
-2026-01-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,94,11.0,24.99,35
-2026-01-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,45,16.5,38.0,15
-2026-01-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,106,18.5,35.0,30
-2026-01-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,70,42.0,79.99,25
-2026-01-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,231,4.2,12.99,60
-2026-01-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,69,6.5,11.5,40
-2026-01-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,60,9.8,16.99,20
-2026-01-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,125,8.0,22.0,45
-2026-01-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,44,21.0,49.5,20
-2026-01-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,89,11.0,24.99,35
-2026-01-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,42,16.5,38.0,15
-2026-01-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,96,18.5,35.0,30
-2026-01-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,69,42.0,79.99,25
-2026-01-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,210,4.2,12.99,60
-2026-01-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,54,6.5,11.5,40
-2026-01-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,56,9.8,16.99,20
-2026-01-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,116,8.0,22.0,45
-2026-01-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,7,37,21.0,49.5,20
-2026-01-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,81,11.0,24.99,35
-2026-01-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,40,16.5,38.0,15
-2026-01-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,11,85,18.5,35.0,30
-2026-01-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,68,42.0,79.99,25
-2026-01-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,189,4.2,12.99,60
-2026-01-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,47,6.5,11.5,40
-2026-01-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,48,9.8,16.99,20
-2026-01-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,102,8.0,22.0,45
-2026-01-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,34,21.0,49.5,20
-2026-01-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,76,11.0,24.99,35
-2026-01-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,40,16.5,38.0,15
-2026-01-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,78,18.5,35.0,30
-2026-01-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,67,42.0,79.99,25
-2026-01-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,178,4.2,12.99,60
-2026-01-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,33,6.5,11.5,40
-2026-01-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,45,9.8,16.99,20
-2026-01-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,92,8.0,22.0,45
-2026-01-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,32,21.0,49.5,20
-2026-01-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,74,11.0,24.99,35
-2026-01-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,39,16.5,38.0,15
-2026-01-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,71,18.5,35.0,30
-2026-01-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,64,42.0,79.99,25
-2026-01-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,168,4.2,12.99,60
-2026-01-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,21,6.5,11.5,40
-2026-01-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,39,9.8,16.99,20
-2026-01-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,82,8.0,22.0,45
-2026-01-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,29,21.0,49.5,20
-2026-01-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,67,11.0,24.99,35
-2026-01-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,38,16.5,38.0,15
-2026-01-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,13,58,18.5,35.0,30
-2026-01-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,63,42.0,79.99,25
-2026-01-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,157,4.2,12.99,60
-2026-01-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,5,16,6.5,11.5,40
-2026-01-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,36,9.8,16.99,20
-2026-01-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,78,8.0,22.0,45
-2026-01-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,25,21.0,49.5,20
-2026-01-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,64,11.0,24.99,35
-2026-01-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,38,16.5,38.0,15
-2026-01-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,51,18.5,35.0,30
-2026-01-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,57,42.0,79.99,25
-2026-01-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,144,4.2,12.99,60
-2026-01-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,7,6.5,11.5,40
-2026-01-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,35,9.8,16.99,20
-2026-01-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,73,8.0,22.0,45
-2026-01-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,23,21.0,49.5,20
-2026-01-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,60,11.0,24.99,35
-2026-01-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,36,16.5,38.0,15
-2026-01-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,46,18.5,35.0,30
-2026-01-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,8,49,42.0,79.99,25
-2026-01-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,129,4.2,12.99,60
-2026-01-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,0,6.5,11.5,40
-2026-01-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,32,9.8,16.99,20
-2026-01-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,58,8.0,22.0,45
-2026-01-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,21,21.0,49.5,20
-2026-01-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,12,48,11.0,24.99,35
-2026-01-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,6,30,16.5,38.0,15
-2026-01-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,38,18.5,35.0,30
-2026-01-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,43,42.0,79.99,25
-2026-01-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,112,4.2,12.99,60
-2026-01-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,26,9.8,16.99,20
-2026-01-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,51,8.0,22.0,45
-2026-01-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,19,21.0,49.5,20
-2026-01-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,43,11.0,24.99,35
-2026-01-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,7,23,16.5,38.0,15
-2026-01-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,31,18.5,35.0,30
-2026-01-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,41,42.0,79.99,25
-2026-01-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,99,4.2,12.99,60
-2026-01-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,20,9.8,16.99,20
-2026-01-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,21,30,8.0,22.0,45
-2026-01-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,15,21.0,49.5,20
-2026-01-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,34,11.0,24.99,35
-2026-01-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,5,18,16.5,38.0,15
-2026-01-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,23,18.5,35.0,30
-2026-01-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,35,42.0,79.99,25
-2026-01-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,84,4.2,12.99,60
-2026-01-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,15,9.8,16.99,20
-2026-01-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,239,8.0,22.0,45
-2026-01-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,14,21.0,49.5,20
-2026-01-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,28,11.0,24.99,35
-2026-01-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,14,16.5,38.0,15
-2026-01-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,18,18.5,35.0,30
-2026-01-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,32,42.0,79.99,25
-2026-01-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,7,77,4.2,12.99,60
-2026-01-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,11,9.8,16.99,20
-2026-01-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,235,8.0,22.0,45
-2026-01-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,100,21.0,49.5,20
-2026-01-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,23,11.0,24.99,35
-2026-01-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,14,16.5,38.0,15
-2026-01-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,129,18.5,35.0,30
-2026-01-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,31,42.0,79.99,25
-2026-01-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,6,71,4.2,12.99,60
-2026-01-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,102,9.8,16.99,20
-2026-01-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,228,8.0,22.0,45
-2026-01-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,98,21.0,49.5,20
-2026-01-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,105,11.0,24.99,35
-2026-01-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,12,16.5,38.0,15
-2026-01-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,126,18.5,35.0,30
-2026-01-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,29,42.0,79.99,25
-2026-01-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,52,4.2,12.99,60
-2026-01-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,97,9.8,16.99,20
-2026-01-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,220,8.0,22.0,45
-2026-01-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,97,21.0,49.5,20
-2026-01-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,101,11.0,24.99,35
-2026-01-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,9,16.5,38.0,15
-2026-01-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,12,114,18.5,35.0,30
-2026-01-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,25,42.0,79.99,25
-2026-01-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,31,4.2,12.99,60
-2026-01-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,93,9.8,16.99,20
-2026-01-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,211,8.0,22.0,45
-2026-01-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,92,21.0,49.5,20
-2026-01-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,93,11.0,24.99,35
-2026-01-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,55,16.5,38.0,15
-2026-01-17,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,11,103,18.5,35.0,30
-2026-01-17,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,20,42.0,79.99,25
-2026-01-17,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,26,152,4.2,12.99,60
-2026-01-17,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-17,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,87,9.8,16.99,20
-2026-01-17,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,199,8.0,22.0,45
-2026-01-17,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,88,21.0,49.5,20
-2026-01-17,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,86,11.0,24.99,35
-2026-01-17,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,53,16.5,38.0,15
-2026-01-18,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,93,18.5,35.0,30
-2026-01-18,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,15,42.0,79.99,25
-2026-01-18,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,131,4.2,12.99,60
-2026-01-18,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-18,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,13,74,9.8,16.99,20
-2026-01-18,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,184,8.0,22.0,45
-2026-01-18,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,83,21.0,49.5,20
-2026-01-18,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,83,11.0,24.99,35
-2026-01-18,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,49,16.5,38.0,15
-2026-01-19,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,88,18.5,35.0,30
-2026-01-19,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,84,42.0,79.99,25
-2026-01-19,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,116,4.2,12.99,60
-2026-01-19,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-19,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,71,9.8,16.99,20
-2026-01-19,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,176,8.0,22.0,45
-2026-01-19,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,0,83,21.0,49.5,20
-2026-01-19,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,79,11.0,24.99,35
-2026-01-19,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,47,16.5,38.0,15
-2026-01-20,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,82,18.5,35.0,30
-2026-01-20,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,82,42.0,79.99,25
-2026-01-20,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,108,4.2,12.99,60
-2026-01-20,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-20,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,69,9.8,16.99,20
-2026-01-20,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,169,8.0,22.0,45
-2026-01-20,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,81,21.0,49.5,20
-2026-01-20,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,78,11.0,24.99,35
-2026-01-20,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,47,16.5,38.0,15
-2026-01-21,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,80,18.5,35.0,30
-2026-01-21,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,78,42.0,79.99,25
-2026-01-21,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,99,4.2,12.99,60
-2026-01-21,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-21,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,68,9.8,16.99,20
-2026-01-21,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,162,8.0,22.0,45
-2026-01-21,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,80,21.0,49.5,20
-2026-01-21,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,74,11.0,24.99,35
-2026-01-21,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,45,16.5,38.0,15
-2026-01-22,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,78,18.5,35.0,30
-2026-01-22,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,74,42.0,79.99,25
-2026-01-22,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,79,4.2,12.99,60
-2026-01-22,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-22,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,67,9.8,16.99,20
-2026-01-22,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,155,8.0,22.0,45
-2026-01-22,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,78,21.0,49.5,20
-2026-01-22,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,70,11.0,24.99,35
-2026-01-22,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,43,16.5,38.0,15
-2026-01-23,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,69,18.5,35.0,30
-2026-01-23,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,68,42.0,79.99,25
-2026-01-23,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,60,4.2,12.99,60
-2026-01-23,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-23,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,57,9.8,16.99,20
-2026-01-23,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,147,8.0,22.0,45
-2026-01-23,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,76,21.0,49.5,20
-2026-01-23,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,61,11.0,24.99,35
-2026-01-23,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,41,16.5,38.0,15
-2026-01-24,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,61,18.5,35.0,30
-2026-01-24,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,64,42.0,79.99,25
-2026-01-24,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,25,35,4.2,12.99,60
-2026-01-24,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-24,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,14,43,9.8,16.99,20
-2026-01-24,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,141,8.0,22.0,45
-2026-01-24,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,74,21.0,49.5,20
-2026-01-24,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,60,11.0,24.99,35
-2026-01-24,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,37,16.5,38.0,15
-2026-01-25,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,13,48,18.5,35.0,30
-2026-01-25,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,61,42.0,79.99,25
-2026-01-25,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,167,4.2,12.99,60
-2026-01-25,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-25,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,33,9.8,16.99,20
-2026-01-25,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,133,8.0,22.0,45
-2026-01-25,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,71,21.0,49.5,20
-2026-01-25,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,52,11.0,24.99,35
-2026-01-25,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,35,16.5,38.0,15
-2026-01-26,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,43,18.5,35.0,30
-2026-01-26,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,56,42.0,79.99,25
-2026-01-26,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,151,4.2,12.99,60
-2026-01-26,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-26,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,11,22,9.8,16.99,20
-2026-01-26,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,125,8.0,22.0,45
-2026-01-26,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,67,21.0,49.5,20
-2026-01-26,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,45,11.0,24.99,35
-2026-01-26,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,33,16.5,38.0,15
-2026-01-27,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,38,18.5,35.0,30
-2026-01-27,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,53,42.0,79.99,25
-2026-01-27,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,141,4.2,12.99,60
-2026-01-27,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-27,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,18,9.8,16.99,20
-2026-01-27,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,116,8.0,22.0,45
-2026-01-27,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,66,21.0,49.5,20
-2026-01-27,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,38,11.0,24.99,35
-2026-01-27,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,29,16.5,38.0,15
-2026-01-28,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,33,18.5,35.0,30
-2026-01-28,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,51,42.0,79.99,25
-2026-01-28,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,133,4.2,12.99,60
-2026-01-28,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-28,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,16,9.8,16.99,20
-2026-01-28,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,109,8.0,22.0,45
-2026-01-28,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,64,21.0,49.5,20
-2026-01-28,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,34,11.0,24.99,35
-2026-01-28,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,28,16.5,38.0,15
-2026-01-29,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,31,18.5,35.0,30
-2026-01-29,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,50,42.0,79.99,25
-2026-01-29,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,124,4.2,12.99,60
-2026-01-29,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-29,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,13,9.8,16.99,20
-2026-01-29,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,100,8.0,22.0,45
-2026-01-29,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,59,21.0,49.5,20
-2026-01-29,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,32,11.0,24.99,35
-2026-01-29,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,27,16.5,38.0,15
-2026-01-30,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,14,17,18.5,35.0,30
-2026-01-30,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,48,42.0,79.99,25
-2026-01-30,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,108,4.2,12.99,60
-2026-01-30,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-30,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,101,9.8,16.99,20
-2026-01-30,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,86,8.0,22.0,45
-2026-01-30,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,53,21.0,49.5,20
-2026-01-30,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,23,11.0,24.99,35
-2026-01-30,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,23,16.5,38.0,15
-2026-01-31,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,120,18.5,35.0,30
-2026-01-31,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,45,42.0,79.99,25
-2026-01-31,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,93,4.2,12.99,60
-2026-01-31,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-01-31,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,96,9.8,16.99,20
-2026-01-31,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,73,8.0,22.0,45
-2026-01-31,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,48,21.0,49.5,20
-2026-01-31,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,106,11.0,24.99,35
-2026-01-31,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,22,16.5,38.0,15
-2026-02-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,113,18.5,35.0,30
-2026-02-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,38,42.0,79.99,25
-2026-02-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,22,71,4.2,12.99,60
-2026-02-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-02-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,11,85,9.8,16.99,20
-2026-02-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,17,56,8.0,22.0,45
-2026-02-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,44,21.0,49.5,20
-2026-02-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,98,11.0,24.99,35
-2026-02-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,18,16.5,38.0,15
-2026-02-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,106,18.5,35.0,30
-2026-02-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,36,42.0,79.99,25
-2026-02-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,55,4.2,12.99,60
-2026-02-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-02-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,83,9.8,16.99,20
-2026-02-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,48,8.0,22.0,45
-2026-02-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,42,21.0,49.5,20
-2026-02-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,91,11.0,24.99,35
-2026-02-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,17,16.5,38.0,15
-2026-02-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,100,18.5,35.0,30
-2026-02-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,35,42.0,79.99,25
-2026-02-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,46,4.2,12.99,60
-2026-02-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,6.5,11.5,40
-2026-02-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,79,9.8,16.99,20
-2026-02-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,41,8.0,22.0,45
-2026-02-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,38,21.0,49.5,20
-2026-02-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,86,11.0,24.99,35
-2026-02-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,15,16.5,38.0,15
-2026-02-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,94,18.5,35.0,30
-2026-02-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,32,42.0,79.99,25
-2026-02-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,6,40,4.2,12.99,60
-2026-02-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,88,6.5,11.5,40
-2026-02-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,76,9.8,16.99,20
-2026-02-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,37,8.0,22.0,45
-2026-02-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,36,21.0,49.5,20
-2026-02-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,84,11.0,24.99,35
-2026-02-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,14,16.5,38.0,15
-2026-02-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,84,18.5,35.0,30
-2026-02-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,29,42.0,79.99,25
-2026-02-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,177,4.2,12.99,60
-2026-02-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,80,6.5,11.5,40
-2026-02-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,72,9.8,16.99,20
-2026-02-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,26,8.0,22.0,45
-2026-02-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,34,21.0,49.5,20
-2026-02-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,81,11.0,24.99,35
-2026-02-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,13,16.5,38.0,15
-2026-02-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,12,72,18.5,35.0,30
-2026-02-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,8,21,42.0,79.99,25
-2026-02-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,165,4.2,12.99,60
-2026-02-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,69,6.5,11.5,40
-2026-02-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,62,9.8,16.99,20
-2026-02-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,239,8.0,22.0,45
-2026-02-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,32,21.0,49.5,20
-2026-02-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,76,11.0,24.99,35
-2026-02-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,10,16.5,38.0,15
-2026-02-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,64,18.5,35.0,30
-2026-02-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,17,42.0,79.99,25
-2026-02-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,14,151,4.2,12.99,60
-2026-02-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,56,6.5,11.5,40
-2026-02-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,54,9.8,16.99,20
-2026-02-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,229,8.0,22.0,45
-2026-02-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,29,21.0,49.5,20
-2026-02-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,71,11.0,24.99,35
-2026-02-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,58,16.5,38.0,15
-2026-02-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,59,18.5,35.0,30
-2026-02-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,85,42.0,79.99,25
-2026-02-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,131,4.2,12.99,60
-2026-02-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,36,6.5,11.5,40
-2026-02-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,48,9.8,16.99,20
-2026-02-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,218,8.0,22.0,45
-2026-02-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,23,21.0,49.5,20
-2026-02-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,62,11.0,24.99,35
-2026-02-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,56,16.5,38.0,15
-2026-02-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,56,18.5,35.0,30
-2026-02-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,83,42.0,79.99,25
-2026-02-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,114,4.2,12.99,60
-2026-02-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,27,6.5,11.5,40
-2026-02-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,44,9.8,16.99,20
-2026-02-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,214,8.0,22.0,45
-2026-02-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,19,21.0,49.5,20
-2026-02-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,57,11.0,24.99,35
-2026-02-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,56,16.5,38.0,15
-2026-02-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,47,18.5,35.0,30
-2026-02-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,81,42.0,79.99,25
-2026-02-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,104,4.2,12.99,60
-2026-02-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,168,6.5,11.5,40
-2026-02-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,38,9.8,16.99,20
-2026-02-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,209,8.0,22.0,45
-2026-02-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,16,21.0,49.5,20
-2026-02-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,50,11.0,24.99,35
-2026-02-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,53,16.5,38.0,15
-2026-02-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,45,18.5,35.0,30
-2026-02-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,79,42.0,79.99,25
-2026-02-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,93,4.2,12.99,60
-2026-02-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,160,6.5,11.5,40
-2026-02-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,36,9.8,16.99,20
-2026-02-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,204,8.0,22.0,45
-2026-02-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,12,21.0,49.5,20
-2026-02-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,45,11.0,24.99,35
-2026-02-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,51,16.5,38.0,15
-2026-02-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,41,18.5,35.0,30
-2026-02-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,73,42.0,79.99,25
-2026-02-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,75,4.2,12.99,60
-2026-02-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,5,155,6.5,11.5,40
-2026-02-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,30,9.8,16.99,20
-2026-02-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,195,8.0,22.0,45
-2026-02-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,97,21.0,49.5,20
-2026-02-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,39,11.0,24.99,35
-2026-02-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,50,16.5,38.0,15
-2026-02-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,34,18.5,35.0,30
-2026-02-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,67,42.0,79.99,25
-2026-02-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,63,4.2,12.99,60
-2026-02-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,140,6.5,11.5,40
-2026-02-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,22,9.8,16.99,20
-2026-02-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,191,8.0,22.0,45
-2026-02-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,94,21.0,49.5,20
-2026-02-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,33,11.0,24.99,35
-2026-02-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,49,16.5,38.0,15
-2026-02-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,26,18.5,35.0,30
-2026-02-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,64,42.0,79.99,25
-2026-02-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,47,4.2,12.99,60
-2026-02-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,129,6.5,11.5,40
-2026-02-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,17,9.8,16.99,20
-2026-02-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,183,8.0,22.0,45
-2026-02-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,91,21.0,49.5,20
-2026-02-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,27,11.0,24.99,35
-2026-02-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,45,16.5,38.0,15
-2026-02-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,18,18.5,35.0,30
-2026-02-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,61,42.0,79.99,25
-2026-02-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,30,4.2,12.99,60
-2026-02-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,16,113,6.5,11.5,40
-2026-02-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,10,9.8,16.99,20
-2026-02-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,178,8.0,22.0,45
-2026-02-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,88,21.0,49.5,20
-2026-02-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,12,15,11.0,24.99,35
-2026-02-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,42,16.5,38.0,15
-2026-02-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,123,18.5,35.0,30
-2026-02-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,58,42.0,79.99,25
-2026-02-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,162,4.2,12.99,60
-2026-02-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,100,6.5,11.5,40
-2026-02-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,101,9.8,16.99,20
-2026-02-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,173,8.0,22.0,45
-2026-02-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,84,21.0,49.5,20
-2026-02-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,95,11.0,24.99,35
-2026-02-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,41,16.5,38.0,15
-2026-02-17,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,119,18.5,35.0,30
-2026-02-17,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,55,42.0,79.99,25
-2026-02-17,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,149,4.2,12.99,60
-2026-02-17,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,91,6.5,11.5,40
-2026-02-17,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,96,9.8,16.99,20
-2026-02-17,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,3,170,8.0,22.0,45
-2026-02-17,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,79,21.0,49.5,20
-2026-02-17,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,90,11.0,24.99,35
-2026-02-17,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,39,16.5,38.0,15
-2026-02-18,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,114,18.5,35.0,30
-2026-02-18,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,51,42.0,79.99,25
-2026-02-18,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,132,4.2,12.99,60
-2026-02-18,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,83,6.5,11.5,40
-2026-02-18,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,93,9.8,16.99,20
-2026-02-18,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,3,167,8.0,22.0,45
-2026-02-18,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,78,21.0,49.5,20
-2026-02-18,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,85,11.0,24.99,35
-2026-02-18,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,38,16.5,38.0,15
-2026-02-19,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,111,18.5,35.0,30
-2026-02-19,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,47,42.0,79.99,25
-2026-02-19,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,114,4.2,12.99,60
-2026-02-19,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,6,77,6.5,11.5,40
-2026-02-19,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,85,9.8,16.99,20
-2026-02-19,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,156,8.0,22.0,45
-2026-02-19,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,73,21.0,49.5,20
-2026-02-19,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,82,11.0,24.99,35
-2026-02-19,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,37,16.5,38.0,15
-2026-02-20,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,103,18.5,35.0,30
-2026-02-20,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,46,42.0,79.99,25
-2026-02-20,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,106,4.2,12.99,60
-2026-02-20,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,64,6.5,11.5,40
-2026-02-20,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,79,9.8,16.99,20
-2026-02-20,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,150,8.0,22.0,45
-2026-02-20,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,68,21.0,49.5,20
-2026-02-20,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,11,71,11.0,24.99,35
-2026-02-20,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,36,16.5,38.0,15
-2026-02-21,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,96,18.5,35.0,30
-2026-02-21,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,43,42.0,79.99,25
-2026-02-21,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,94,4.2,12.99,60
-2026-02-21,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,23,41,6.5,11.5,40
-2026-02-21,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,76,9.8,16.99,20
-2026-02-21,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,138,8.0,22.0,45
-2026-02-21,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,65,21.0,49.5,20
-2026-02-21,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,69,11.0,24.99,35
-2026-02-21,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,34,16.5,38.0,15
-2026-02-22,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,87,18.5,35.0,30
-2026-02-22,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,37,42.0,79.99,25
-2026-02-22,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,75,4.2,12.99,60
-2026-02-22,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,16,25,6.5,11.5,40
-2026-02-22,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,70,9.8,16.99,20
-2026-02-22,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,16,122,8.0,22.0,45
-2026-02-22,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,64,21.0,49.5,20
-2026-02-22,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,63,11.0,24.99,35
-2026-02-22,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,32,16.5,38.0,15
-2026-02-23,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,82,18.5,35.0,30
-2026-02-23,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,34,42.0,79.99,25
-2026-02-23,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,65,4.2,12.99,60
-2026-02-23,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,165,6.5,11.5,40
-2026-02-23,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,66,9.8,16.99,20
-2026-02-23,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,111,8.0,22.0,45
-2026-02-23,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,60,21.0,49.5,20
-2026-02-23,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,61,11.0,24.99,35
-2026-02-23,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,31,16.5,38.0,15
-2026-02-24,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,75,18.5,35.0,30
-2026-02-24,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,29,42.0,79.99,25
-2026-02-24,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,57,4.2,12.99,60
-2026-02-24,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,155,6.5,11.5,40
-2026-02-24,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,61,9.8,16.99,20
-2026-02-24,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,102,8.0,22.0,45
-2026-02-24,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,55,21.0,49.5,20
-2026-02-24,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,56,11.0,24.99,35
-2026-02-24,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,27,16.5,38.0,15
-2026-02-25,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,70,18.5,35.0,30
-2026-02-25,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,25,42.0,79.99,25
-2026-02-25,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,47,4.2,12.99,60
-2026-02-25,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,147,6.5,11.5,40
-2026-02-25,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,0,61,9.8,16.99,20
-2026-02-25,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,92,8.0,22.0,45
-2026-02-25,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,54,21.0,49.5,20
-2026-02-25,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,54,11.0,24.99,35
-2026-02-25,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,26,16.5,38.0,15
-2026-02-26,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,64,18.5,35.0,30
-2026-02-26,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,22,42.0,79.99,25
-2026-02-26,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,7,40,4.2,12.99,60
-2026-02-26,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,138,6.5,11.5,40
-2026-02-26,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,54,9.8,16.99,20
-2026-02-26,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,81,8.0,22.0,45
-2026-02-26,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,50,21.0,49.5,20
-2026-02-26,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,49,11.0,24.99,35
-2026-02-26,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,25,16.5,38.0,15
-2026-02-27,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,60,18.5,35.0,30
-2026-02-27,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,20,42.0,79.99,25
-2026-02-27,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,22,165,4.2,12.99,60
-2026-02-27,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,118,6.5,11.5,40
-2026-02-27,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,49,9.8,16.99,20
-2026-02-27,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,66,8.0,22.0,45
-2026-02-27,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,44,21.0,49.5,20
-2026-02-27,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,44,11.0,24.99,35
-2026-02-27,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,21,16.5,38.0,15
-2026-02-28,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,51,18.5,35.0,30
-2026-02-28,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,16,42.0,79.99,25
-2026-02-28,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,147,4.2,12.99,60
-2026-02-28,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,98,6.5,11.5,40
-2026-02-28,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,42,9.8,16.99,20
-2026-02-28,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,53,8.0,22.0,45
-2026-02-28,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,40,21.0,49.5,20
-2026-02-28,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,40,11.0,24.99,35
-2026-02-28,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,18,16.5,38.0,15
-2026-03-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,46,18.5,35.0,30
-2026-03-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,86,42.0,79.99,25
-2026-03-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,127,4.2,12.99,60
-2026-03-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,85,6.5,11.5,40
-2026-03-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,38,9.8,16.99,20
-2026-03-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,47,8.0,22.0,45
-2026-03-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,0,40,21.0,49.5,20
-2026-03-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,35,11.0,24.99,35
-2026-03-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,14,16.5,38.0,15
-2026-03-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,39,18.5,35.0,30
-2026-03-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,83,42.0,79.99,25
-2026-03-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,24,103,4.2,12.99,60
-2026-03-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,75,6.5,11.5,40
-2026-03-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,34,9.8,16.99,20
-2026-03-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,38,8.0,22.0,45
-2026-03-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,38,21.0,49.5,20
-2026-03-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,34,11.0,24.99,35
-2026-03-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,12,16.5,38.0,15
-2026-03-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,34,18.5,35.0,30
-2026-03-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,80,42.0,79.99,25
-2026-03-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,92,4.2,12.99,60
-2026-03-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,65,6.5,11.5,40
-2026-03-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,26,9.8,16.99,20
-2026-03-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,25,8.0,22.0,45
-2026-03-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,36,21.0,49.5,20
-2026-03-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,31,11.0,24.99,35
-2026-03-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,12,16.5,38.0,15
-2026-03-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,29,18.5,35.0,30
-2026-03-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,78,42.0,79.99,25
-2026-03-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,81,4.2,12.99,60
-2026-03-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,56,6.5,11.5,40
-2026-03-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,19,9.8,16.99,20
-2026-03-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,243,8.0,22.0,45
-2026-03-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,35,21.0,49.5,20
-2026-03-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,30,11.0,24.99,35
-2026-03-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,12,16.5,38.0,15
-2026-03-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,20,18.5,35.0,30
-2026-03-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,71,42.0,79.99,25
-2026-03-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,66,4.2,12.99,60
-2026-03-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,47,6.5,11.5,40
-2026-03-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,17,9.8,16.99,20
-2026-03-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,231,8.0,22.0,45
-2026-03-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,34,21.0,49.5,20
-2026-03-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,28,11.0,24.99,35
-2026-03-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,10,16.5,38.0,15
-2026-03-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,128,18.5,35.0,30
-2026-03-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,64,42.0,79.99,25
-2026-03-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,49,4.2,12.99,60
-2026-03-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,19,28,6.5,11.5,40
-2026-03-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,9,8,9.8,16.99,20
-2026-03-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,218,8.0,22.0,45
-2026-03-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,31,21.0,49.5,20
-2026-03-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,21,11.0,24.99,35
-2026-03-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,6,53,16.5,38.0,15
-2026-03-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,15,113,18.5,35.0,30
-2026-03-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,60,42.0,79.99,25
-2026-03-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,25,24,4.2,12.99,60
-2026-03-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,167,6.5,11.5,40
-2026-03-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,94,9.8,16.99,20
-2026-03-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,204,8.0,22.0,45
-2026-03-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,28,21.0,49.5,20
-2026-03-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,10,98,11.0,24.99,35
-2026-03-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,52,16.5,38.0,15
-2026-03-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,105,18.5,35.0,30
-2026-03-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,55,42.0,79.99,25
-2026-03-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,153,4.2,12.99,60
-2026-03-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,17,150,6.5,11.5,40
-2026-03-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,89,9.8,16.99,20
-2026-03-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,195,8.0,22.0,45
-2026-03-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,25,21.0,49.5,20
-2026-03-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,90,11.0,24.99,35
-2026-03-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,50,16.5,38.0,15
-2026-03-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,100,18.5,35.0,30
-2026-03-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,53,42.0,79.99,25
-2026-03-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,138,4.2,12.99,60
-2026-03-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,138,6.5,11.5,40
-2026-03-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,87,9.8,16.99,20
-2026-03-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,186,8.0,22.0,45
-2026-03-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,21,21.0,49.5,20
-2026-03-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,87,11.0,24.99,35
-2026-03-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,48,16.5,38.0,15
-2026-03-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,93,18.5,35.0,30
-2026-03-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,52,42.0,79.99,25
-2026-03-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,127,4.2,12.99,60
-2026-03-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,130,6.5,11.5,40
-2026-03-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,84,9.8,16.99,20
-2026-03-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,182,8.0,22.0,45
-2026-03-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,17,21.0,49.5,20
-2026-03-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,10,77,11.0,24.99,35
-2026-03-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,48,16.5,38.0,15
-2026-03-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,84,18.5,35.0,30
-2026-03-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,49,42.0,79.99,25
-2026-03-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,116,4.2,12.99,60
-2026-03-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,6,124,6.5,11.5,40
-2026-03-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,82,9.8,16.99,20
-2026-03-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,176,8.0,22.0,45
-2026-03-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,16,21.0,49.5,20
-2026-03-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,72,11.0,24.99,35
-2026-03-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,47,16.5,38.0,15
-2026-03-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,74,18.5,35.0,30
-2026-03-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,45,42.0,79.99,25
-2026-03-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,103,4.2,12.99,60
-2026-03-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,113,6.5,11.5,40
-2026-03-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,74,9.8,16.99,20
-2026-03-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,171,8.0,22.0,45
-2026-03-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,13,21.0,49.5,20
-2026-03-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,71,11.0,24.99,35
-2026-03-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,45,16.5,38.0,15
-2026-03-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,68,18.5,35.0,30
-2026-03-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,41,42.0,79.99,25
-2026-03-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,83,4.2,12.99,60
-2026-03-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,99,6.5,11.5,40
-2026-03-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,66,9.8,16.99,20
-2026-03-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,159,8.0,22.0,45
-2026-03-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,97,21.0,49.5,20
-2026-03-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,66,11.0,24.99,35
-2026-03-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,44,16.5,38.0,15
-2026-03-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,60,18.5,35.0,30
-2026-03-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,35,42.0,79.99,25
-2026-03-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,64,4.2,12.99,60
-2026-03-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,85,6.5,11.5,40
-2026-03-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,59,9.8,16.99,20
-2026-03-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,146,8.0,22.0,45
-2026-03-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,92,21.0,49.5,20
-2026-03-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,62,11.0,24.99,35
-2026-03-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,40,16.5,38.0,15
-2026-03-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,53,18.5,35.0,30
-2026-03-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,28,42.0,79.99,25
-2026-03-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,43,4.2,12.99,60
-2026-03-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,74,6.5,11.5,40
-2026-03-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,12,47,9.8,16.99,20
-2026-03-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,138,8.0,22.0,45
-2026-03-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,90,21.0,49.5,20
-2026-03-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,54,11.0,24.99,35
-2026-03-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,38,16.5,38.0,15
-2026-03-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,46,18.5,35.0,30
-2026-03-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,23,42.0,79.99,25
-2026-03-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,35,4.2,12.99,60
-2026-03-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,64,6.5,11.5,40
-2026-03-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,46,9.8,16.99,20
-2026-03-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,134,8.0,22.0,45
-2026-03-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,86,21.0,49.5,20
-2026-03-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,48,11.0,24.99,35
-2026-03-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,38,16.5,38.0,15
+2026-01-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,114,450.0,899.0,30
+2026-01-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,77,1400.0,2799.0,25
+2026-01-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,240,120.0,299.0,60
+2026-01-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,83,350.0,599.0,40
+2026-01-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,66,550.0,999.0,20
+2026-01-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,133,250.0,699.0,45
+2026-01-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,48,750.0,1899.0,20
+2026-01-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,94,350.0,799.0,35
+2026-01-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,45,500.0,1299.0,15
+2026-01-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,106,450.0,899.0,30
+2026-01-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,70,1400.0,2799.0,25
+2026-01-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,231,120.0,299.0,60
+2026-01-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,69,350.0,599.0,40
+2026-01-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,60,550.0,999.0,20
+2026-01-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,125,250.0,699.0,45
+2026-01-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,44,750.0,1899.0,20
+2026-01-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,89,350.0,799.0,35
+2026-01-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,42,500.0,1299.0,15
+2026-01-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,96,450.0,899.0,30
+2026-01-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,69,1400.0,2799.0,25
+2026-01-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,210,120.0,299.0,60
+2026-01-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,54,350.0,599.0,40
+2026-01-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,56,550.0,999.0,20
+2026-01-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,116,250.0,699.0,45
+2026-01-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,7,37,750.0,1899.0,20
+2026-01-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,81,350.0,799.0,35
+2026-01-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,40,500.0,1299.0,15
+2026-01-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,11,85,450.0,899.0,30
+2026-01-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,68,1400.0,2799.0,25
+2026-01-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,189,120.0,299.0,60
+2026-01-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,47,350.0,599.0,40
+2026-01-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,48,550.0,999.0,20
+2026-01-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,102,250.0,699.0,45
+2026-01-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,34,750.0,1899.0,20
+2026-01-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,76,350.0,799.0,35
+2026-01-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,40,500.0,1299.0,15
+2026-01-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,78,450.0,899.0,30
+2026-01-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,67,1400.0,2799.0,25
+2026-01-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,178,120.0,299.0,60
+2026-01-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,33,350.0,599.0,40
+2026-01-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,45,550.0,999.0,20
+2026-01-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,92,250.0,699.0,45
+2026-01-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,32,750.0,1899.0,20
+2026-01-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,74,350.0,799.0,35
+2026-01-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,39,500.0,1299.0,15
+2026-01-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,71,450.0,899.0,30
+2026-01-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,64,1400.0,2799.0,25
+2026-01-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,168,120.0,299.0,60
+2026-01-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,21,350.0,599.0,40
+2026-01-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,39,550.0,999.0,20
+2026-01-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,82,250.0,699.0,45
+2026-01-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,29,750.0,1899.0,20
+2026-01-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,67,350.0,799.0,35
+2026-01-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,38,500.0,1299.0,15
+2026-01-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,13,58,450.0,899.0,30
+2026-01-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,63,1400.0,2799.0,25
+2026-01-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,157,120.0,299.0,60
+2026-01-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,5,16,350.0,599.0,40
+2026-01-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,36,550.0,999.0,20
+2026-01-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,78,250.0,699.0,45
+2026-01-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,25,750.0,1899.0,20
+2026-01-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,64,350.0,799.0,35
+2026-01-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,38,500.0,1299.0,15
+2026-01-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,51,450.0,899.0,30
+2026-01-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,57,1400.0,2799.0,25
+2026-01-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,144,120.0,299.0,60
+2026-01-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,7,350.0,599.0,40
+2026-01-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,35,550.0,999.0,20
+2026-01-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,73,250.0,699.0,45
+2026-01-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,23,750.0,1899.0,20
+2026-01-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,60,350.0,799.0,35
+2026-01-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,36,500.0,1299.0,15
+2026-01-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,46,450.0,899.0,30
+2026-01-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,8,49,1400.0,2799.0,25
+2026-01-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,129,120.0,299.0,60
+2026-01-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,7,0,350.0,599.0,40
+2026-01-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,32,550.0,999.0,20
+2026-01-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,58,250.0,699.0,45
+2026-01-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,21,750.0,1899.0,20
+2026-01-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,12,48,350.0,799.0,35
+2026-01-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,6,30,500.0,1299.0,15
+2026-01-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,38,450.0,899.0,30
+2026-01-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,43,1400.0,2799.0,25
+2026-01-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,112,120.0,299.0,60
+2026-01-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,26,550.0,999.0,20
+2026-01-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,51,250.0,699.0,45
+2026-01-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,19,750.0,1899.0,20
+2026-01-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,43,350.0,799.0,35
+2026-01-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,7,23,500.0,1299.0,15
+2026-01-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,31,450.0,899.0,30
+2026-01-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,41,1400.0,2799.0,25
+2026-01-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,99,120.0,299.0,60
+2026-01-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,20,550.0,999.0,20
+2026-01-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,21,30,250.0,699.0,45
+2026-01-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,15,750.0,1899.0,20
+2026-01-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,34,350.0,799.0,35
+2026-01-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,5,18,500.0,1299.0,15
+2026-01-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,23,450.0,899.0,30
+2026-01-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,35,1400.0,2799.0,25
+2026-01-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,84,120.0,299.0,60
+2026-01-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,15,550.0,999.0,20
+2026-01-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,239,250.0,699.0,45
+2026-01-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,14,750.0,1899.0,20
+2026-01-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,28,350.0,799.0,35
+2026-01-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,14,500.0,1299.0,15
+2026-01-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,18,450.0,899.0,30
+2026-01-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,32,1400.0,2799.0,25
+2026-01-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,7,77,120.0,299.0,60
+2026-01-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,11,550.0,999.0,20
+2026-01-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,235,250.0,699.0,45
+2026-01-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,100,750.0,1899.0,20
+2026-01-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,23,350.0,799.0,35
+2026-01-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,14,500.0,1299.0,15
+2026-01-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,129,450.0,899.0,30
+2026-01-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,31,1400.0,2799.0,25
+2026-01-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,6,71,120.0,299.0,60
+2026-01-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,102,550.0,999.0,20
+2026-01-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,228,250.0,699.0,45
+2026-01-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,98,750.0,1899.0,20
+2026-01-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,105,350.0,799.0,35
+2026-01-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,12,500.0,1299.0,15
+2026-01-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,126,450.0,899.0,30
+2026-01-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,29,1400.0,2799.0,25
+2026-01-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,52,120.0,299.0,60
+2026-01-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,97,550.0,999.0,20
+2026-01-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,220,250.0,699.0,45
+2026-01-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,97,750.0,1899.0,20
+2026-01-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,101,350.0,799.0,35
+2026-01-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,9,500.0,1299.0,15
+2026-01-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,12,114,450.0,899.0,30
+2026-01-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,25,1400.0,2799.0,25
+2026-01-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,31,120.0,299.0,60
+2026-01-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,93,550.0,999.0,20
+2026-01-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,211,250.0,699.0,45
+2026-01-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,92,750.0,1899.0,20
+2026-01-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,93,350.0,799.0,35
+2026-01-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,55,500.0,1299.0,15
+2026-01-17,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,11,103,450.0,899.0,30
+2026-01-17,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,20,1400.0,2799.0,25
+2026-01-17,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,26,152,120.0,299.0,60
+2026-01-17,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-17,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,87,550.0,999.0,20
+2026-01-17,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,199,250.0,699.0,45
+2026-01-17,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,88,750.0,1899.0,20
+2026-01-17,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,86,350.0,799.0,35
+2026-01-17,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,53,500.0,1299.0,15
+2026-01-18,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,93,450.0,899.0,30
+2026-01-18,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,15,1400.0,2799.0,25
+2026-01-18,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,131,120.0,299.0,60
+2026-01-18,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-18,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,13,74,550.0,999.0,20
+2026-01-18,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,184,250.0,699.0,45
+2026-01-18,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,83,750.0,1899.0,20
+2026-01-18,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,83,350.0,799.0,35
+2026-01-18,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,49,500.0,1299.0,15
+2026-01-19,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,88,450.0,899.0,30
+2026-01-19,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,84,1400.0,2799.0,25
+2026-01-19,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,116,120.0,299.0,60
+2026-01-19,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-19,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,71,550.0,999.0,20
+2026-01-19,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,176,250.0,699.0,45
+2026-01-19,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,0,83,750.0,1899.0,20
+2026-01-19,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,79,350.0,799.0,35
+2026-01-19,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,47,500.0,1299.0,15
+2026-01-20,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,82,450.0,899.0,30
+2026-01-20,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,82,1400.0,2799.0,25
+2026-01-20,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,108,120.0,299.0,60
+2026-01-20,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-20,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,69,550.0,999.0,20
+2026-01-20,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,169,250.0,699.0,45
+2026-01-20,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,81,750.0,1899.0,20
+2026-01-20,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,78,350.0,799.0,35
+2026-01-20,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,47,500.0,1299.0,15
+2026-01-21,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,80,450.0,899.0,30
+2026-01-21,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,78,1400.0,2799.0,25
+2026-01-21,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,99,120.0,299.0,60
+2026-01-21,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-21,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,68,550.0,999.0,20
+2026-01-21,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,162,250.0,699.0,45
+2026-01-21,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,80,750.0,1899.0,20
+2026-01-21,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,74,350.0,799.0,35
+2026-01-21,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,45,500.0,1299.0,15
+2026-01-22,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,78,450.0,899.0,30
+2026-01-22,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,74,1400.0,2799.0,25
+2026-01-22,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,79,120.0,299.0,60
+2026-01-22,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-22,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,67,550.0,999.0,20
+2026-01-22,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,155,250.0,699.0,45
+2026-01-22,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,78,750.0,1899.0,20
+2026-01-22,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,70,350.0,799.0,35
+2026-01-22,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,43,500.0,1299.0,15
+2026-01-23,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,69,450.0,899.0,30
+2026-01-23,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,68,1400.0,2799.0,25
+2026-01-23,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,60,120.0,299.0,60
+2026-01-23,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-23,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,57,550.0,999.0,20
+2026-01-23,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,147,250.0,699.0,45
+2026-01-23,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,76,750.0,1899.0,20
+2026-01-23,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,61,350.0,799.0,35
+2026-01-23,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,41,500.0,1299.0,15
+2026-01-24,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,61,450.0,899.0,30
+2026-01-24,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,64,1400.0,2799.0,25
+2026-01-24,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,25,35,120.0,299.0,60
+2026-01-24,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-24,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,14,43,550.0,999.0,20
+2026-01-24,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,141,250.0,699.0,45
+2026-01-24,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,74,750.0,1899.0,20
+2026-01-24,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,60,350.0,799.0,35
+2026-01-24,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,37,500.0,1299.0,15
+2026-01-25,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,13,48,450.0,899.0,30
+2026-01-25,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,61,1400.0,2799.0,25
+2026-01-25,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,167,120.0,299.0,60
+2026-01-25,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-25,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,33,550.0,999.0,20
+2026-01-25,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,133,250.0,699.0,45
+2026-01-25,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,71,750.0,1899.0,20
+2026-01-25,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,52,350.0,799.0,35
+2026-01-25,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,35,500.0,1299.0,15
+2026-01-26,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,43,450.0,899.0,30
+2026-01-26,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,56,1400.0,2799.0,25
+2026-01-26,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,151,120.0,299.0,60
+2026-01-26,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-26,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,11,22,550.0,999.0,20
+2026-01-26,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,125,250.0,699.0,45
+2026-01-26,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,67,750.0,1899.0,20
+2026-01-26,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,45,350.0,799.0,35
+2026-01-26,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,33,500.0,1299.0,15
+2026-01-27,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,38,450.0,899.0,30
+2026-01-27,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,53,1400.0,2799.0,25
+2026-01-27,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,141,120.0,299.0,60
+2026-01-27,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-27,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,18,550.0,999.0,20
+2026-01-27,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,116,250.0,699.0,45
+2026-01-27,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,66,750.0,1899.0,20
+2026-01-27,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,38,350.0,799.0,35
+2026-01-27,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,29,500.0,1299.0,15
+2026-01-28,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,33,450.0,899.0,30
+2026-01-28,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,51,1400.0,2799.0,25
+2026-01-28,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,133,120.0,299.0,60
+2026-01-28,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-28,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,16,550.0,999.0,20
+2026-01-28,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,109,250.0,699.0,45
+2026-01-28,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,64,750.0,1899.0,20
+2026-01-28,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,34,350.0,799.0,35
+2026-01-28,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,28,500.0,1299.0,15
+2026-01-29,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,31,450.0,899.0,30
+2026-01-29,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,50,1400.0,2799.0,25
+2026-01-29,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,124,120.0,299.0,60
+2026-01-29,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-29,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,13,550.0,999.0,20
+2026-01-29,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,100,250.0,699.0,45
+2026-01-29,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,59,750.0,1899.0,20
+2026-01-29,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,32,350.0,799.0,35
+2026-01-29,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,27,500.0,1299.0,15
+2026-01-30,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,14,17,450.0,899.0,30
+2026-01-30,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,48,1400.0,2799.0,25
+2026-01-30,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,108,120.0,299.0,60
+2026-01-30,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-30,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,101,550.0,999.0,20
+2026-01-30,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,86,250.0,699.0,45
+2026-01-30,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,53,750.0,1899.0,20
+2026-01-30,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,23,350.0,799.0,35
+2026-01-30,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,23,500.0,1299.0,15
+2026-01-31,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,120,450.0,899.0,30
+2026-01-31,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,45,1400.0,2799.0,25
+2026-01-31,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,93,120.0,299.0,60
+2026-01-31,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-01-31,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,96,550.0,999.0,20
+2026-01-31,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,73,250.0,699.0,45
+2026-01-31,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,48,750.0,1899.0,20
+2026-01-31,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,106,350.0,799.0,35
+2026-01-31,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,22,500.0,1299.0,15
+2026-02-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,113,450.0,899.0,30
+2026-02-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,38,1400.0,2799.0,25
+2026-02-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,22,71,120.0,299.0,60
+2026-02-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-02-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,11,85,550.0,999.0,20
+2026-02-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,17,56,250.0,699.0,45
+2026-02-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,44,750.0,1899.0,20
+2026-02-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,98,350.0,799.0,35
+2026-02-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,18,500.0,1299.0,15
+2026-02-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,106,450.0,899.0,30
+2026-02-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,36,1400.0,2799.0,25
+2026-02-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,55,120.0,299.0,60
+2026-02-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-02-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,83,550.0,999.0,20
+2026-02-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,48,250.0,699.0,45
+2026-02-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,42,750.0,1899.0,20
+2026-02-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,91,350.0,799.0,35
+2026-02-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,17,500.0,1299.0,15
+2026-02-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,100,450.0,899.0,30
+2026-02-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,35,1400.0,2799.0,25
+2026-02-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,9,46,120.0,299.0,60
+2026-02-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,0,0,350.0,599.0,40
+2026-02-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,79,550.0,999.0,20
+2026-02-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,7,41,250.0,699.0,45
+2026-02-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,38,750.0,1899.0,20
+2026-02-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,86,350.0,799.0,35
+2026-02-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,15,500.0,1299.0,15
+2026-02-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,94,450.0,899.0,30
+2026-02-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,32,1400.0,2799.0,25
+2026-02-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,6,40,120.0,299.0,60
+2026-02-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,88,350.0,599.0,40
+2026-02-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,76,550.0,999.0,20
+2026-02-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,37,250.0,699.0,45
+2026-02-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,36,750.0,1899.0,20
+2026-02-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,84,350.0,799.0,35
+2026-02-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,14,500.0,1299.0,15
+2026-02-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,84,450.0,899.0,30
+2026-02-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,29,1400.0,2799.0,25
+2026-02-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,177,120.0,299.0,60
+2026-02-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,80,350.0,599.0,40
+2026-02-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,72,550.0,999.0,20
+2026-02-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,26,250.0,699.0,45
+2026-02-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,34,750.0,1899.0,20
+2026-02-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,81,350.0,799.0,35
+2026-02-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,13,500.0,1299.0,15
+2026-02-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,12,72,450.0,899.0,30
+2026-02-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,8,21,1400.0,2799.0,25
+2026-02-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,165,120.0,299.0,60
+2026-02-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,69,350.0,599.0,40
+2026-02-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,10,62,550.0,999.0,20
+2026-02-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,239,250.0,699.0,45
+2026-02-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,32,750.0,1899.0,20
+2026-02-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,76,350.0,799.0,35
+2026-02-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,10,500.0,1299.0,15
+2026-02-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,64,450.0,899.0,30
+2026-02-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,17,1400.0,2799.0,25
+2026-02-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,14,151,120.0,299.0,60
+2026-02-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,56,350.0,599.0,40
+2026-02-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,54,550.0,999.0,20
+2026-02-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,229,250.0,699.0,45
+2026-02-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,29,750.0,1899.0,20
+2026-02-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,71,350.0,799.0,35
+2026-02-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,58,500.0,1299.0,15
+2026-02-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,59,450.0,899.0,30
+2026-02-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,85,1400.0,2799.0,25
+2026-02-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,131,120.0,299.0,60
+2026-02-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,36,350.0,599.0,40
+2026-02-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,48,550.0,999.0,20
+2026-02-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,218,250.0,699.0,45
+2026-02-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,23,750.0,1899.0,20
+2026-02-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,9,62,350.0,799.0,35
+2026-02-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,56,500.0,1299.0,15
+2026-02-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,56,450.0,899.0,30
+2026-02-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,83,1400.0,2799.0,25
+2026-02-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,114,120.0,299.0,60
+2026-02-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,27,350.0,599.0,40
+2026-02-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,44,550.0,999.0,20
+2026-02-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,214,250.0,699.0,45
+2026-02-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,19,750.0,1899.0,20
+2026-02-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,57,350.0,799.0,35
+2026-02-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,56,500.0,1299.0,15
+2026-02-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,47,450.0,899.0,30
+2026-02-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,81,1400.0,2799.0,25
+2026-02-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,104,120.0,299.0,60
+2026-02-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,168,350.0,599.0,40
+2026-02-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,38,550.0,999.0,20
+2026-02-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,209,250.0,699.0,45
+2026-02-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,16,750.0,1899.0,20
+2026-02-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,50,350.0,799.0,35
+2026-02-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,53,500.0,1299.0,15
+2026-02-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,2,45,450.0,899.0,30
+2026-02-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,79,1400.0,2799.0,25
+2026-02-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,93,120.0,299.0,60
+2026-02-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,160,350.0,599.0,40
+2026-02-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,36,550.0,999.0,20
+2026-02-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,204,250.0,699.0,45
+2026-02-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,12,750.0,1899.0,20
+2026-02-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,45,350.0,799.0,35
+2026-02-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,51,500.0,1299.0,15
+2026-02-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,41,450.0,899.0,30
+2026-02-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,73,1400.0,2799.0,25
+2026-02-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,75,120.0,299.0,60
+2026-02-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,5,155,350.0,599.0,40
+2026-02-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,30,550.0,999.0,20
+2026-02-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,195,250.0,699.0,45
+2026-02-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,97,750.0,1899.0,20
+2026-02-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,39,350.0,799.0,35
+2026-02-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,50,500.0,1299.0,15
+2026-02-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,34,450.0,899.0,30
+2026-02-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,67,1400.0,2799.0,25
+2026-02-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,63,120.0,299.0,60
+2026-02-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,140,350.0,599.0,40
+2026-02-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,22,550.0,999.0,20
+2026-02-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,191,250.0,699.0,45
+2026-02-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,94,750.0,1899.0,20
+2026-02-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,33,350.0,799.0,35
+2026-02-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,49,500.0,1299.0,15
+2026-02-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,26,450.0,899.0,30
+2026-02-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,64,1400.0,2799.0,25
+2026-02-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,16,47,120.0,299.0,60
+2026-02-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,129,350.0,599.0,40
+2026-02-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,17,550.0,999.0,20
+2026-02-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,183,250.0,699.0,45
+2026-02-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,91,750.0,1899.0,20
+2026-02-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,27,350.0,799.0,35
+2026-02-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,45,500.0,1299.0,15
+2026-02-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,18,450.0,899.0,30
+2026-02-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,61,1400.0,2799.0,25
+2026-02-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,30,120.0,299.0,60
+2026-02-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,16,113,350.0,599.0,40
+2026-02-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,10,550.0,999.0,20
+2026-02-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,178,250.0,699.0,45
+2026-02-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,88,750.0,1899.0,20
+2026-02-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,12,15,350.0,799.0,35
+2026-02-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,42,500.0,1299.0,15
+2026-02-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,123,450.0,899.0,30
+2026-02-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,58,1400.0,2799.0,25
+2026-02-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,162,120.0,299.0,60
+2026-02-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,100,350.0,599.0,40
+2026-02-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,101,550.0,999.0,20
+2026-02-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,173,250.0,699.0,45
+2026-02-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,84,750.0,1899.0,20
+2026-02-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,95,350.0,799.0,35
+2026-02-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,41,500.0,1299.0,15
+2026-02-17,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,119,450.0,899.0,30
+2026-02-17,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,55,1400.0,2799.0,25
+2026-02-17,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,149,120.0,299.0,60
+2026-02-17,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,91,350.0,599.0,40
+2026-02-17,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,96,550.0,999.0,20
+2026-02-17,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,3,170,250.0,699.0,45
+2026-02-17,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,79,750.0,1899.0,20
+2026-02-17,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,90,350.0,799.0,35
+2026-02-17,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,39,500.0,1299.0,15
+2026-02-18,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,114,450.0,899.0,30
+2026-02-18,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,51,1400.0,2799.0,25
+2026-02-18,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,132,120.0,299.0,60
+2026-02-18,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,83,350.0,599.0,40
+2026-02-18,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,93,550.0,999.0,20
+2026-02-18,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,3,167,250.0,699.0,45
+2026-02-18,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,78,750.0,1899.0,20
+2026-02-18,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,85,350.0,799.0,35
+2026-02-18,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,38,500.0,1299.0,15
+2026-02-19,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,3,111,450.0,899.0,30
+2026-02-19,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,47,1400.0,2799.0,25
+2026-02-19,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,114,120.0,299.0,60
+2026-02-19,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,6,77,350.0,599.0,40
+2026-02-19,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,85,550.0,999.0,20
+2026-02-19,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,156,250.0,699.0,45
+2026-02-19,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,73,750.0,1899.0,20
+2026-02-19,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,82,350.0,799.0,35
+2026-02-19,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,37,500.0,1299.0,15
+2026-02-20,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,103,450.0,899.0,30
+2026-02-20,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,46,1400.0,2799.0,25
+2026-02-20,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,106,120.0,299.0,60
+2026-02-20,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,64,350.0,599.0,40
+2026-02-20,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,79,550.0,999.0,20
+2026-02-20,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,150,250.0,699.0,45
+2026-02-20,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,68,750.0,1899.0,20
+2026-02-20,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,11,71,350.0,799.0,35
+2026-02-20,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,36,500.0,1299.0,15
+2026-02-21,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,96,450.0,899.0,30
+2026-02-21,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,43,1400.0,2799.0,25
+2026-02-21,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,12,94,120.0,299.0,60
+2026-02-21,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,23,41,350.0,599.0,40
+2026-02-21,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,76,550.0,999.0,20
+2026-02-21,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,138,250.0,699.0,45
+2026-02-21,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,65,750.0,1899.0,20
+2026-02-21,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,69,350.0,799.0,35
+2026-02-21,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,34,500.0,1299.0,15
+2026-02-22,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,87,450.0,899.0,30
+2026-02-22,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,37,1400.0,2799.0,25
+2026-02-22,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,75,120.0,299.0,60
+2026-02-22,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,16,25,350.0,599.0,40
+2026-02-22,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,6,70,550.0,999.0,20
+2026-02-22,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,16,122,250.0,699.0,45
+2026-02-22,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,64,750.0,1899.0,20
+2026-02-22,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,63,350.0,799.0,35
+2026-02-22,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,32,500.0,1299.0,15
+2026-02-23,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,82,450.0,899.0,30
+2026-02-23,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,34,1400.0,2799.0,25
+2026-02-23,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,65,120.0,299.0,60
+2026-02-23,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,165,350.0,599.0,40
+2026-02-23,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,66,550.0,999.0,20
+2026-02-23,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,111,250.0,699.0,45
+2026-02-23,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,60,750.0,1899.0,20
+2026-02-23,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,61,350.0,799.0,35
+2026-02-23,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,31,500.0,1299.0,15
+2026-02-24,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,75,450.0,899.0,30
+2026-02-24,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,29,1400.0,2799.0,25
+2026-02-24,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,57,120.0,299.0,60
+2026-02-24,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,155,350.0,599.0,40
+2026-02-24,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,61,550.0,999.0,20
+2026-02-24,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,102,250.0,699.0,45
+2026-02-24,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,55,750.0,1899.0,20
+2026-02-24,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,56,350.0,799.0,35
+2026-02-24,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,27,500.0,1299.0,15
+2026-02-25,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,70,450.0,899.0,30
+2026-02-25,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,25,1400.0,2799.0,25
+2026-02-25,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,10,47,120.0,299.0,60
+2026-02-25,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,147,350.0,599.0,40
+2026-02-25,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,0,61,550.0,999.0,20
+2026-02-25,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,10,92,250.0,699.0,45
+2026-02-25,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,54,750.0,1899.0,20
+2026-02-25,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,54,350.0,799.0,35
+2026-02-25,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,26,500.0,1299.0,15
+2026-02-26,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,64,450.0,899.0,30
+2026-02-26,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,22,1400.0,2799.0,25
+2026-02-26,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,7,40,120.0,299.0,60
+2026-02-26,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,138,350.0,599.0,40
+2026-02-26,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,54,550.0,999.0,20
+2026-02-26,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,11,81,250.0,699.0,45
+2026-02-26,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,50,750.0,1899.0,20
+2026-02-26,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,49,350.0,799.0,35
+2026-02-26,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,25,500.0,1299.0,15
+2026-02-27,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,4,60,450.0,899.0,30
+2026-02-27,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,20,1400.0,2799.0,25
+2026-02-27,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,22,165,120.0,299.0,60
+2026-02-27,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,118,350.0,599.0,40
+2026-02-27,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,49,550.0,999.0,20
+2026-02-27,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,15,66,250.0,699.0,45
+2026-02-27,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,6,44,750.0,1899.0,20
+2026-02-27,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,44,350.0,799.0,35
+2026-02-27,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,21,500.0,1299.0,15
+2026-02-28,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,51,450.0,899.0,30
+2026-02-28,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,16,1400.0,2799.0,25
+2026-02-28,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,147,120.0,299.0,60
+2026-02-28,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,20,98,350.0,599.0,40
+2026-02-28,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,42,550.0,999.0,20
+2026-02-28,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,53,250.0,699.0,45
+2026-02-28,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,40,750.0,1899.0,20
+2026-02-28,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,40,350.0,799.0,35
+2026-02-28,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,3,18,500.0,1299.0,15
+2026-03-01,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,46,450.0,899.0,30
+2026-03-01,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,86,1400.0,2799.0,25
+2026-03-01,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,127,120.0,299.0,60
+2026-03-01,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,13,85,350.0,599.0,40
+2026-03-01,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,38,550.0,999.0,20
+2026-03-01,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,47,250.0,699.0,45
+2026-03-01,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,0,40,750.0,1899.0,20
+2026-03-01,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,35,350.0,799.0,35
+2026-03-01,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,14,500.0,1299.0,15
+2026-03-02,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,39,450.0,899.0,30
+2026-03-02,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,83,1400.0,2799.0,25
+2026-03-02,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,24,103,120.0,299.0,60
+2026-03-02,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,75,350.0,599.0,40
+2026-03-02,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,4,34,550.0,999.0,20
+2026-03-02,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,38,250.0,699.0,45
+2026-03-02,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,38,750.0,1899.0,20
+2026-03-02,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,34,350.0,799.0,35
+2026-03-02,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,12,500.0,1299.0,15
+2026-03-03,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,34,450.0,899.0,30
+2026-03-03,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,80,1400.0,2799.0,25
+2026-03-03,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,92,120.0,299.0,60
+2026-03-03,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,65,350.0,599.0,40
+2026-03-03,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,26,550.0,999.0,20
+2026-03-03,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,25,250.0,699.0,45
+2026-03-03,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,36,750.0,1899.0,20
+2026-03-03,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,31,350.0,799.0,35
+2026-03-03,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,12,500.0,1299.0,15
+2026-03-04,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,29,450.0,899.0,30
+2026-03-04,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,78,1400.0,2799.0,25
+2026-03-04,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,81,120.0,299.0,60
+2026-03-04,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,56,350.0,599.0,40
+2026-03-04,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,19,550.0,999.0,20
+2026-03-04,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,243,250.0,699.0,45
+2026-03-04,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,35,750.0,1899.0,20
+2026-03-04,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,30,350.0,799.0,35
+2026-03-04,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,12,500.0,1299.0,15
+2026-03-05,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,20,450.0,899.0,30
+2026-03-05,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,71,1400.0,2799.0,25
+2026-03-05,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,66,120.0,299.0,60
+2026-03-05,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,9,47,350.0,599.0,40
+2026-03-05,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,17,550.0,999.0,20
+2026-03-05,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,231,250.0,699.0,45
+2026-03-05,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,34,750.0,1899.0,20
+2026-03-05,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,2,28,350.0,799.0,35
+2026-03-05,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,10,500.0,1299.0,15
+2026-03-06,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,128,450.0,899.0,30
+2026-03-06,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,64,1400.0,2799.0,25
+2026-03-06,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,17,49,120.0,299.0,60
+2026-03-06,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,19,28,350.0,599.0,40
+2026-03-06,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,9,8,550.0,999.0,20
+2026-03-06,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,218,250.0,699.0,45
+2026-03-06,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,31,750.0,1899.0,20
+2026-03-06,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,7,21,350.0,799.0,35
+2026-03-06,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,6,53,500.0,1299.0,15
+2026-03-07,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,15,113,450.0,899.0,30
+2026-03-07,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,60,1400.0,2799.0,25
+2026-03-07,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,25,24,120.0,299.0,60
+2026-03-07,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,15,167,350.0,599.0,40
+2026-03-07,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,94,550.0,999.0,20
+2026-03-07,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,14,204,250.0,699.0,45
+2026-03-07,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,28,750.0,1899.0,20
+2026-03-07,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,10,98,350.0,799.0,35
+2026-03-07,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,52,500.0,1299.0,15
+2026-03-08,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,105,450.0,899.0,30
+2026-03-08,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,55,1400.0,2799.0,25
+2026-03-08,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,18,153,120.0,299.0,60
+2026-03-08,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,17,150,350.0,599.0,40
+2026-03-08,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,5,89,550.0,999.0,20
+2026-03-08,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,195,250.0,699.0,45
+2026-03-08,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,25,750.0,1899.0,20
+2026-03-08,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,90,350.0,799.0,35
+2026-03-08,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,50,500.0,1299.0,15
+2026-03-09,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,5,100,450.0,899.0,30
+2026-03-09,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,2,53,1400.0,2799.0,25
+2026-03-09,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,15,138,120.0,299.0,60
+2026-03-09,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,12,138,350.0,599.0,40
+2026-03-09,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,87,550.0,999.0,20
+2026-03-09,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,9,186,250.0,699.0,45
+2026-03-09,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,21,750.0,1899.0,20
+2026-03-09,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,3,87,350.0,799.0,35
+2026-03-09,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,48,500.0,1299.0,15
+2026-03-10,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,93,450.0,899.0,30
+2026-03-10,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,1,52,1400.0,2799.0,25
+2026-03-10,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,127,120.0,299.0,60
+2026-03-10,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,8,130,350.0,599.0,40
+2026-03-10,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,3,84,550.0,999.0,20
+2026-03-10,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,182,250.0,699.0,45
+2026-03-10,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,17,750.0,1899.0,20
+2026-03-10,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,10,77,350.0,799.0,35
+2026-03-10,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,48,500.0,1299.0,15
+2026-03-11,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,9,84,450.0,899.0,30
+2026-03-11,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,3,49,1400.0,2799.0,25
+2026-03-11,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,11,116,120.0,299.0,60
+2026-03-11,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,6,124,350.0,599.0,40
+2026-03-11,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,2,82,550.0,999.0,20
+2026-03-11,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,6,176,250.0,699.0,45
+2026-03-11,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,1,16,750.0,1899.0,20
+2026-03-11,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,72,350.0,799.0,35
+2026-03-11,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,47,500.0,1299.0,15
+2026-03-12,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,10,74,450.0,899.0,30
+2026-03-12,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,45,1400.0,2799.0,25
+2026-03-12,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,13,103,120.0,299.0,60
+2026-03-12,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,113,350.0,599.0,40
+2026-03-12,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,74,550.0,999.0,20
+2026-03-12,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,5,171,250.0,699.0,45
+2026-03-12,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,13,750.0,1899.0,20
+2026-03-12,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,1,71,350.0,799.0,35
+2026-03-12,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,45,500.0,1299.0,15
+2026-03-13,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,6,68,450.0,899.0,30
+2026-03-13,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,4,41,1400.0,2799.0,25
+2026-03-13,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,20,83,120.0,299.0,60
+2026-03-13,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,99,350.0,599.0,40
+2026-03-13,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,8,66,550.0,999.0,20
+2026-03-13,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,12,159,250.0,699.0,45
+2026-03-13,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,3,97,750.0,1899.0,20
+2026-03-13,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,5,66,350.0,799.0,35
+2026-03-13,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,1,44,500.0,1299.0,15
+2026-03-14,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,8,60,450.0,899.0,30
+2026-03-14,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,6,35,1400.0,2799.0,25
+2026-03-14,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,19,64,120.0,299.0,60
+2026-03-14,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,14,85,350.0,599.0,40
+2026-03-14,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,7,59,550.0,999.0,20
+2026-03-14,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,13,146,250.0,699.0,45
+2026-03-14,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,5,92,750.0,1899.0,20
+2026-03-14,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,4,62,350.0,799.0,35
+2026-03-14,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,4,40,500.0,1299.0,15
+2026-03-15,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,53,450.0,899.0,30
+2026-03-15,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,7,28,1400.0,2799.0,25
+2026-03-15,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,21,43,120.0,299.0,60
+2026-03-15,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,11,74,350.0,599.0,40
+2026-03-15,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,12,47,550.0,999.0,20
+2026-03-15,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,8,138,250.0,699.0,45
+2026-03-15,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,2,90,750.0,1899.0,20
+2026-03-15,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,8,54,350.0,799.0,35
+2026-03-15,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,2,38,500.0,1299.0,15
+2026-03-16,SKU-ELE-0042,Wireless Ergonomic Mouse,Electronics,7,46,450.0,899.0,30
+2026-03-16,SKU-ELE-0105,Mechanical Gaming Keyboard,Electronics,5,23,1400.0,2799.0,25
+2026-03-16,SKU-ELE-0210,USB-C Fast Charging Cable (2m),Electronics,8,35,120.0,299.0,60
+2026-03-16,SKU-GRO-0005,Organic Roasted Almonds (500g),Grocery,10,64,350.0,599.0,40
+2026-03-16,SKU-GRO-0012,Cold-Pressed Extra Virgin Olive Oil (1L),Grocery,1,46,550.0,999.0,20
+2026-03-16,SKU-CLO-0100,Unisex Classic Cotton Crewneck T-Shirt,Clothing,4,134,250.0,699.0,45
+2026-03-16,SKU-CLO-0155,Slim Fit Denim Jeans,Clothing,4,86,750.0,1899.0,20
+2026-03-16,SKU-HOM-0077,Stainless Steel Thermal Water Bottle (750ml),Home,6,48,350.0,799.0,35
+2026-03-16,SKU-HOM-0120,Microfiber Anti-Bacterial Bed Sheet Set,Home,0,38,500.0,1299.0,15

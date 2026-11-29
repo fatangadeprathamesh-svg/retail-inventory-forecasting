@@ -42,8 +42,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 120,
         "reorder_point": 30,
         "lead_time_days": 5,
-        "unit_cost": 18.50,
-        "unit_price": 35.00,
+        "unit_cost": 450.00,
+        "unit_price": 899.00,
     },
     "SKU-ELE-0105": {
         "name": "Mechanical Gaming Keyboard",
@@ -51,8 +51,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 85,
         "reorder_point": 25,
         "lead_time_days": 7,
-        "unit_cost": 42.00,
-        "unit_price": 79.99,
+        "unit_cost": 1400.00,
+        "unit_price": 2799.00,
     },
     "SKU-ELE-0210": {
         "name": "USB-C Fast Charging Cable (2m)",
@@ -60,8 +60,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 250,
         "reorder_point": 60,
         "lead_time_days": 3,
-        "unit_cost": 4.20,
-        "unit_price": 12.99,
+        "unit_cost": 120.00,
+        "unit_price": 299.00,
     },
     "SKU-GRO-0005": {
         "name": "Organic Roasted Almonds (500g)",
@@ -69,8 +69,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 90,
         "reorder_point": 40,
         "lead_time_days": 4,
-        "unit_cost": 6.50,
-        "unit_price": 11.50,
+        "unit_cost": 350.00,
+        "unit_price": 599.00,
     },
     "SKU-GRO-0012": {
         "name": "Cold-Pressed Extra Virgin Olive Oil (1L)",
@@ -78,8 +78,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 65,
         "reorder_point": 20,
         "lead_time_days": 6,
-        "unit_cost": 9.80,
-        "unit_price": 16.99,
+        "unit_cost": 550.00,
+        "unit_price": 999.00,
     },
     "SKU-CLO-0100": {
         "name": "Unisex Classic Cotton Crewneck T-Shirt",
@@ -87,8 +87,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 140,
         "reorder_point": 45,
         "lead_time_days": 8,
-        "unit_cost": 8.00,
-        "unit_price": 22.00,
+        "unit_cost": 250.00,
+        "unit_price": 699.00,
     },
     "SKU-CLO-0155": {
         "name": "Slim Fit Denim Jeans",
@@ -96,8 +96,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 50,
         "reorder_point": 20,
         "lead_time_days": 10,
-        "unit_cost": 21.00,
-        "unit_price": 49.50,
+        "unit_cost": 750.00,
+        "unit_price": 1899.00,
     },
     "SKU-HOM-0077": {
         "name": "Stainless Steel Thermal Water Bottle (750ml)",
@@ -105,8 +105,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 110,
         "reorder_point": 35,
         "lead_time_days": 5,
-        "unit_cost": 11.00,
-        "unit_price": 24.99,
+        "unit_cost": 350.00,
+        "unit_price": 799.00,
     },
     "SKU-HOM-0120": {
         "name": "Microfiber Anti-Bacterial Bed Sheet Set",
@@ -114,8 +114,8 @@ DEFAULT_CATALOG: Dict[str, Dict[str, Any]] = {
         "stock": 40,
         "reorder_point": 15,
         "lead_time_days": 7,
-        "unit_cost": 16.50,
-        "unit_price": 38.00,
+        "unit_cost": 500.00,
+        "unit_price": 1299.00,
     },
 }
 
