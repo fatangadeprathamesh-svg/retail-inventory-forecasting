@@ -1,5 +1,6 @@
 # Retail Inventory & Demand Forecasting Tool (Project P7)
 **Group G07 | Postgraduate Python & Supply Chain Analytics**
+
 Prathamesh Fatangade FM1201
 Manas Chavan FM1120
 
