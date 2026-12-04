@@ -2,6 +2,7 @@
 **Group G07 | Postgraduate Python & Supply Chain Analytics**
 
 Prathamesh Fatangade FM1201
+
 Manas Chavan FM1120
 
 An enterprise-inspired, beginner-friendly retail inventory management and demand forecasting tool built in Python. The system tracks on-hand stock via transaction ledgers, standardises unstructured SKU inputs with regular expressions, forecasts near-term demand using NumPy-powered Simple Moving Averages (SMA), fires automated reorder alerts using pure control structures, and computes financial inventory turnover ratios using Pandas.
